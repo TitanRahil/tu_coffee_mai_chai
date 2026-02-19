@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff4d00;
+}
+
+.neon-text {
+  text-shadow: 0 0 10px rgba(255, 77, 0, 0.5);
+}
+
+/* Base styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #e5e5e5;
+  overflow-x: hidden;
+}
+
+/* FORCE Relevance AI chat to top layer */
+iframe[src*="relevanceai"],
+div[id*="relevance"],
+div[class*="relevance"] {
+  position: fixed !important;
+  z-index: 999999 !important;
+}
+
+#mobile-menu-overlay {
+  background-color: #000000 !important;
+  opacity: 1 !important;
+  z-index: 9999 !important;
+}
