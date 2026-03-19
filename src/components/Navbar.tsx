@@ -46,12 +46,12 @@ const Navbar: React.FC = () => {
       ? 'bg-black py-3 border-white/20 shadow-2xl'
       : 'bg-black py-5 border-white/10'
       }`}>
-      <div className="container mx-auto px-6 md:px-20 flex justify-between items-center">
+      <div className="container mx-auto px-4 md:px-20 flex justify-between items-center">
         <div className="flex items-center gap-2">
           <Link
             to="/"
             onClick={handleLogoClick}
-            className={`text-3xl font-display font-bold tracking-tighter transition-all duration-300 ${scrolled ? 'text-brand-orange scale-95' : 'text-white'
+            className={`text-2xl md:text-3xl font-display font-bold tracking-tighter transition-all duration-300 ${scrolled ? 'text-brand-orange scale-95' : 'text-white'
               }`}
           >
             TCMC
@@ -78,25 +78,27 @@ const Navbar: React.FC = () => {
           </Link>
         </div>
 
-        <Link
-          to="/location"
-          className="bg-brand-orange text-white px-5 py-2 text-xs font-black uppercase tracking-tighter hover:bg-white hover:text-black transition-all duration-300 shadow-lg active:scale-95"
-        >
-          Find Us
-        </Link>
+        <div className="flex items-center gap-3 md:gap-5">
+          <Link
+            to="/order-now"
+            className="bg-brand-orange text-white px-3 py-1.5 md:px-5 md:py-2 text-[10px] md:text-xs font-black uppercase tracking-tighter hover:bg-white hover:text-black transition-all duration-300 shadow-lg active:scale-95 whitespace-nowrap"
+          >
+            Order Now
+          </Link>
 
-        {/* Mobile Menu Button */}
-        <button
-          className="md:hidden text-white hover:text-brand-orange transition-colors"
-          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-        >
-          {mobileMenuOpen ? (
-            // Using a simple X SVG inline if Icon not available, or assume Icons.Close/Menu exists now
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
-          ) : (
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
-          )}
-        </button>
+          {/* Mobile Menu Button */}
+          <button
+            className="md:hidden text-white hover:text-brand-orange transition-colors flex items-center p-1"
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+          >
+            {mobileMenuOpen ? (
+              // Using a simple X SVG inline if Icon not available, or assume Icons.Close/Menu exists now
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            ) : (
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            )}
+          </button>
+        </div>
       </div>
 
       {/* Mobile Menu Overlay */}
@@ -139,11 +141,11 @@ const Navbar: React.FC = () => {
           <div className="w-16 h-px bg-white/20 my-2"></div>
 
           <Link
-            to="/location"
+            to="/order-now"
             onClick={() => setMobileMenuOpen(false)}
             className="w-64 py-4 border border-white/20 text-white font-bold uppercase tracking-[0.2em] text-center hover:bg-white hover:text-black transition-all duration-300"
           >
-            Find Us
+            Order Now
           </Link>
         </div>
       </div>

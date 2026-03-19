@@ -8,6 +8,7 @@ import Reviews from '../components/Reviews';
 import Location from '../components/Location';
 import Faq from '../components/Faq';
 import Perfection from '../components/Perfection';
+import OrderForm from '../components/OrderForm';
 
 const Home: React.FC = () => {
     return (
@@ -15,11 +16,17 @@ const Home: React.FC = () => {
             <Hero />
             <Features />
             <MenuGrid />
+            <div className="container mx-auto px-6 md:px-20 py-12 lg:py-24 max-w-5xl">
+                <OrderForm />
+            </div>
             <SignaturePicks />
             <Vibe />
             <Reviews />
             <Perfection />
             <Faq />
+            <div className="container mx-auto px-6 md:px-20 pb-12 lg:pb-24 max-w-5xl">
+                <OrderForm />
+            </div>
             <Location />
         </>
     );

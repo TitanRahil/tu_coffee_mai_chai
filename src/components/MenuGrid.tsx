@@ -19,24 +19,24 @@ const MenuGrid: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
           {MENU_ITEMS.map((item) => (
-            <div key={item.id} className="group cursor-default">
-              <div className="relative aspect-square overflow-hidden mb-6 bg-brand-dark">
+            <Link to={`/menu/${item.category}`} key={item.id} className="group cursor-pointer block">
+              <div className="relative aspect-square overflow-hidden mb-6 bg-brand-dark rounded-lg">
                 <img
                   src={item.image}
                   alt={item.name}
                   className="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700 ease-out"
                 />
-                <div className="absolute inset-0 ring-1 ring-inset ring-white/10 group-hover:ring-white/30 transition-all"></div>
+                <div className="absolute inset-0 ring-1 ring-inset ring-white/10 group-hover:ring-white/30 transition-all rounded-lg"></div>
               </div>
 
               <div className="flex justify-between items-start mb-2">
-                <h3 className="text-xl font-bold text-white group-hover:text-brand-orange transition-colors">
+                <h3 className="text-xl font-bold text-white group-hover:text-brand-orange transition-colors whitespace-pre-line">
                   {item.name}
                 </h3>
                 <span className="text-brand-orange font-mono font-bold">{item.price}</span>
               </div>
               <p className="text-sm text-gray-400">{item.description}</p>
-            </div>
+            </Link>
           ))}
         </div>
 

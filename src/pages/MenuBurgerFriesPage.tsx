@@ -43,9 +43,12 @@ const MenuBurgerFriesPage: React.FC = () => {
                     <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/50 to-transparent"></div>
                 </div>
 
-                <h1 className="text-4xl md:text-6xl font-bold font-display text-center mb-12">
+                <h1 className="text-4xl md:text-6xl font-bold font-display text-center mb-4">
                     Burgers & <span className="text-brand-orange">Fries</span>
                 </h1>
+                <div className="flex justify-center mt-8 mb-16">
+                    <Link to="/order-now" className="bg-brand-orange text-white px-8 py-3 font-black uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-300 shadow-lg active:scale-95 text-sm md:text-base">Order Now</Link>
+                </div>
 
                 <p className="text-center text-gray-400 mb-16 max-w-2xl mx-auto hidden">
                     Craving something savory? Dive into our signature burgers and crispy fries.

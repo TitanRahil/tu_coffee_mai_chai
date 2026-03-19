@@ -7,6 +7,7 @@ import MenuPage from './pages/MenuPage';
 import VibePage from './pages/VibePage';
 import FaqPage from './pages/FaqPage';
 import LocationPage from './pages/LocationPage';
+import OrderNowPage from './pages/OrderNowPage';
 
 import MenuBurgerFriesPage from './pages/MenuBurgerFriesPage';
 import MenuPizzaPage from './pages/MenuPizzaPage';
@@ -20,6 +21,9 @@ import MenuChickenStripsPage from './pages/MenuChickenStripsPage';
 import MenuDessertsPage from './pages/MenuDessertsPage';
 import MenuCoffeePage from './pages/MenuCoffeePage';
 import MenuChaiPage from './pages/MenuChaiPage';
+import MenuGrilledChickenPage from './pages/MenuGrilledChickenPage';
+import MenuMughlaiPage from './pages/MenuMughlaiPage';
+import MenuBiryaniPage from './pages/MenuBiryaniPage';
 
 function App() {
   return (
@@ -42,9 +46,13 @@ function App() {
             <Route path="/menu/desserts" element={<MenuDessertsPage />} />
             <Route path="/menu/coffee" element={<MenuCoffeePage />} />
             <Route path="/menu/chai" element={<MenuChaiPage />} />
+            <Route path="/menu/grilled-chicken" element={<MenuGrilledChickenPage />} />
+            <Route path="/menu/mughlai" element={<MenuMughlaiPage />} />
+            <Route path="/menu/biryani" element={<MenuBiryaniPage />} />
             <Route path="/vibe" element={<VibePage />} />
             <Route path="/faq" element={<FaqPage />} />
             <Route path="/location" element={<LocationPage />} />
+            <Route path="/order-now" element={<OrderNowPage />} />
           </Routes>
         </main>
         <Footer />

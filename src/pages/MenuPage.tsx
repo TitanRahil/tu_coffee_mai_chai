@@ -19,19 +19,22 @@ const MenuPage: React.FC = () => {
                         <Link
                             key={category.id}
                             to={
-                                category.id === 'burgers-fries' ? '/menu/burgers-fries' :
-                                    category.id === 'pizza' ? '/menu/pizza' :
-                                        category.id === 'shakes' ? '/menu/shakes' :
-                                            category.id === 'mocktails' ? '/menu/mocktails' :
-                                                category.id === 'pasta' ? '/menu/pasta' :
-                                                    category.id === 'sandwich' ? '/menu/sandwich' :
-                                                        category.id === 'maggie' ? '/menu/maggie' :
-                                                            category.id === 'momos' ? '/menu/momos' :
-                                                                category.id === 'chicken' ? '/menu/chicken' :
-                                                                    category.id === 'desserts' ? '/menu/desserts' :
-                                                                        category.id === 'coffee' ? '/menu/coffee' :
-                                                                            category.id === 'chai' ? '/menu/chai' :
-                                                                                '#'
+                                category.id === 'grilled-chicken' ? '/menu/grilled-chicken' :
+                                    category.id === 'biryani' ? '/menu/biryani' :
+                                        category.id === 'mughlai' ? '/menu/mughlai' :
+                                            category.id === 'burgers-fries' ? '/menu/burgers-fries' :
+                                                category.id === 'pizza' ? '/menu/pizza' :
+                                                    category.id === 'shakes' ? '/menu/shakes' :
+                                                        category.id === 'mocktails' ? '/menu/mocktails' :
+                                                            category.id === 'pasta' ? '/menu/pasta' :
+                                                                category.id === 'sandwich' ? '/menu/sandwich' :
+                                                                    category.id === 'maggie' ? '/menu/maggie' :
+                                                                        category.id === 'momos' ? '/menu/momos' :
+                                                                            category.id === 'chicken' ? '/menu/chicken' :
+                                                                                category.id === 'desserts' ? '/menu/desserts' :
+                                                                                    category.id === 'coffee' ? '/menu/coffee' :
+                                                                                        category.id === 'chai' ? '/menu/chai' :
+                                                                                            '#'
                             }
                             className="group cursor-pointer hover:scale-105 transition-transform duration-500 block"
                         >

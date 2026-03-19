@@ -38,9 +38,12 @@ const MenuSandwichPage: React.FC = () => {
                     <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/50 to-transparent"></div>
                 </div>
 
-                <h1 className="text-4xl md:text-6xl font-bold font-display text-center mb-12">
+                <h1 className="text-4xl md:text-6xl font-bold font-display text-center mb-4">
                     Sandwich & <span className="text-brand-orange">Rolls</span>
                 </h1>
+                <div className="flex justify-center mt-8 mb-16">
+                    <Link to="/order-now" className="bg-brand-orange text-white px-8 py-3 font-black uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-300 shadow-lg active:scale-95 text-sm md:text-base">Order Now</Link>
+                </div>
 
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
                     {/* Rolls/Wraps Section */}

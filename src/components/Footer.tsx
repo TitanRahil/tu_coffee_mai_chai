@@ -11,10 +11,13 @@ const Footer: React.FC = () => {
         </div>
 
         <div className="flex items-center gap-6">
-          <a href="#" className="text-gray-400 hover:text-brand-orange transition-colors">
+          <a href="https://www.instagram.com/tucoffeemaichai.cafe?igsh=eDN4b2RmaXlxZWlx" target="_blank" rel="noreferrer" className="text-gray-400 hover:text-brand-orange transition-colors">
             <Icons.Instagram />
           </a>
-          <a href="#" className="text-gray-400 hover:text-brand-orange transition-colors group flex items-center gap-2 text-sm font-bold uppercase">
+          <a href="tel:+917042011014" className="text-gray-400 hover:text-brand-orange transition-colors group flex items-center gap-2 text-sm font-bold uppercase">
+            <span>Call: 70420 11014</span>
+          </a>
+          <a href="https://wa.me/917042011014" target="_blank" rel="noreferrer" className="text-gray-400 hover:text-brand-orange transition-colors group flex items-center gap-2 text-sm font-bold uppercase">
             <span>WhatsApp</span>
           </a>
         </div>

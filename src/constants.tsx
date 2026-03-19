@@ -10,6 +10,7 @@ import WingsImg from './components/imgs/Generate_an_image_202601201955.jpg';
 import ShakeImg from './components/imgs/Generate_img_of_202601202014.jpg';
 import VegBurgerImg from './components/imgs/Generate_img_of_202601202013.jpg';
 import RingsImg from './components/imgs/Generate_img_of_202601202001.jpg';
+import ChickenRollImg from './components/imgs/chicken roll.jpg';
 
 import MenuBurgerFriesImg from './components/imgs/menu_burger_fries.jpg';
 import MenuChaiImg from './components/imgs/menu_chai.jpg';
@@ -24,6 +25,9 @@ import MenuSandwichImg from './components/imgs/menu_sandwich.jpg';
 import MenuShakeImg from './components/imgs/menu_shake.jpg';
 
 import MenuMomosImg from './components/imgs/menu_momos.jpg';
+import GrilledChickenImg from './components/imgs/Tandoori_chicken_on_grill_pan_ac2a7c8237.jpg';
+import BiryaniImg from './components/imgs/Chicken_biryani_in_copper_handi_0e1915f7a1.jpg';
+import MughlaiImg from './components/imgs/Mughlai_chicken_dish_copper_bowl_009eb10938.jpg';
 
 // Icons
 export const Icons = {
@@ -80,24 +84,23 @@ export const SIGNATURE_PICKS: MenuItem[] = [
     id: 's1',
     name: 'Midnight Oreo Shake',
     description: 'A towering masterpiece. Vanilla bean soft serve spun with double crushed Oreos, topped with a mountain of whipped cream and cookie dust. Served in a chilled glass.',
-    price: '₹249',
+    price: '₹99',
     category: 'drink',
     image: OreoShakeImg
   },
   {
     id: 's2',
-    name: 'Loaded Masala Fries',
-    description: 'Crispy fries tossed in peri-peri masala, topped with liquid cheese, chopped onions, jalapeños, and tandoori mayo drizzle.',
-    price: '₹199',
+    name: 'Cheesy Fries',
+    description: 'Golden crispy fries smothered in a generous pour of melted cheese sauce, topped with jalapeños and a smoky seasoning kick.',
+    price: '₹99',
     category: 'side',
-    isSpicy: true,
     image: LoadedFriesImg
   },
   {
     id: 's3',
-    name: 'The Tughlakabad King',
-    description: 'Double grilled patties, melted cheese splice, caramelized onions, crisp lettuce, and our secret makhani sauce on a brioche bun.',
-    price: '₹299',
+    name: 'TCMC Spl Fried Tandoori Chicken Burger',
+    description: 'Our house special — a crispy fried chicken patty marinated overnight in tandoori spices, layered with smoky mayo, fresh onions, and crunchy lettuce on a toasted brioche bun.',
+    price: '₹199',
     category: 'burger',
     image: SmashBurgerImg
   }
@@ -105,52 +108,76 @@ export const SIGNATURE_PICKS: MenuItem[] = [
 
 export const MENU_ITEMS: MenuItem[] = [
   {
+    id: 'm-new-1',
+    name: 'Grilled Chicken',
+    description: 'Juicy and smoky grilled chicken prepared with authentic spices and served hot.',
+    price: '₹249',
+    category: 'grilled-chicken',
+    image: GrilledChickenImg
+  },
+  {
+    id: 'm-new-2',
+    name: 'Chicken Biryani',
+    description: 'Authentic dum biryani cooked beautifully with fragrant rice and tender chicken.',
+    price: '₹299',
+    category: 'biryani',
+    image: BiryaniImg
+  },
+  {
+    id: 'm-new-3',
+    name: 'Mughlai Chicken',
+    description: 'Rich, creamy and flavorful authentic Mughlai chicken curry.',
+    price: '₹349',
+    category: 'mughlai',
+    image: MughlaiImg
+  },
+  {
     id: 'm1',
-    name: 'Classic Burger',
-    description: 'Our signature crispy veg patty, fresh lettuce, tomatoes, onions, and classic mayo on a soft bun.',
-    price: '₹229',
-    category: 'burger',
-    image: ClassicSmashImg
+    name: 'Tandoori Chicken Pizza',
+    description: 'A smoky, bold pizza loaded with juicy tandoori chicken tikka chunks, caramelized onions, bell peppers, and a generous mozzarella melt — finished with a drizzle of mint chutney.',
+    price: '₹199',
+    category: 'pizza',
+    image: MenuPizzaImg
   },
   {
     id: 'm2',
-    name: 'Paneer Makhani Burger',
-    description: 'Grilled paneer slab, rich makhani gravy sauce, onions, and crisp lettuce.',
-    price: '₹179',
-    category: 'burger',
+    name: 'Fried Tandoori Chicken Burger',
+    description: 'Crispy fried chicken patty marinated in tandoori spices, layered with smoky mayo, fresh onions, and crunchy lettuce on a toasted bun.',
+    price: '₹149',
+    category: 'burgers-fries',
     image: AustinBurgerImg
   },
   {
     id: 'm3',
-    name: 'Spicy Veggie Delight',
-    description: 'Mixed vegetable patty with indian spices, mint mayo, and cheese slice.',
-    price: '₹149',
-    category: 'burger',
-    image: VegBurgerImg
+    name: 'Chocolate Shake',
+    description: 'Thick, indulgent, and loaded with rich chocolate flavour — blended with premium cocoa, vanilla ice cream, and topped with a swirl of whipped cream.',
+    price: '₹99',
+    category: 'shakes',
+    image: MenuShakeImg
   },
   {
     id: 'm4',
-    name: 'Tandoori Wings',
+    name: 'CHICKEN HOT WINGS\n4 PCS',
     description: 'Juicy chicken wings marinated in tandoori spices and grilled to perfection.',
-    price: '₹249',
-    category: 'side',
+    price: '₹149',
+    category: 'chicken',
     image: WingsImg
   },
   {
     id: 'm5',
-    name: 'Kurkure Onion Rings',
-    description: 'Beer-battered onion rings dusted with chat masala, served with mint chutney.',
-    price: '₹149',
-    category: 'side',
-    image: RingsImg
+    name: 'Classic Wrap',
+    description: 'A soft flour wrap packed with tender grilled chicken, crisp lettuce, onions, and a smoky mayo drizzle — rolled tight and served hot.',
+    price: '₹99',
+    category: 'sandwich',
+    image: ChickenRollImg
   },
   {
     id: 'm6',
-    name: 'Kesar Pista Shake',
-    description: 'Rich and creamy shake blended with saffron, pistachios, and vanilla ice cream.',
-    price: '₹199',
-    category: 'drink',
-    image: ShakeImg
+    name: 'Classic Coffee',
+    description: 'A bold, smooth cup brewed fresh to order — rich espresso balanced with the perfect amount of steamed milk. Simple, strong, and satisfying.',
+    price: '₹50',
+    category: 'coffee',
+    image: MenuCoffeeImg
   },
 ];
 
@@ -176,6 +203,21 @@ export const REVIEWS: Review[] = [
 ];
 
 export const MENU_CATEGORIES = [
+  {
+    title: 'Grilled Chicken',
+    image: GrilledChickenImg,
+    id: 'grilled-chicken'
+  },
+  {
+    title: 'Biryani',
+    image: BiryaniImg,
+    id: 'biryani'
+  },
+  {
+    title: 'Mughlai',
+    image: MughlaiImg,
+    id: 'mughlai'
+  },
   {
     title: 'Burgers & Fries',
     image: MenuBurgerFriesImg,

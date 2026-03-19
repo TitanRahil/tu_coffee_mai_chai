@@ -36,9 +36,12 @@ const MenuShakesPage: React.FC = () => {
                     <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/50 to-transparent"></div>
                 </div>
 
-                <h1 className="text-4xl md:text-6xl font-bold font-display text-center mb-12">
+                <h1 className="text-4xl md:text-6xl font-bold font-display text-center mb-4">
                     Our <span className="text-brand-orange">Shakes</span>
                 </h1>
+                <div className="flex justify-center mt-8 mb-16">
+                    <Link to="/order-now" className="bg-brand-orange text-white px-8 py-3 font-black uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-300 shadow-lg active:scale-95 text-sm md:text-base">Order Now</Link>
+                </div>
 
                 <div className="max-w-3xl mx-auto">
                     <div className="bg-white/5 rounded-2xl p-4 md:p-8 border border-white/10 backdrop-blur-sm">
